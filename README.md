@@ -1,0 +1,1 @@
+Coffee Pony: Einzelunternehmen Mirvan Banko; Hosting Cloudflare; E-Mail Microsoft Outlook/Microsoft 365. Rezepturen vorläufig bestätigt. Rechtstexte sind Entwürfe, vor Livegang fachlich prüfen. Web3Forms-Liveversand nicht getestet.
